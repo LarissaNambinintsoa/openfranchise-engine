@@ -28,6 +28,12 @@ export function hashPhone(e164: string): string {
   return createHash('sha256').update(e164).digest('hex');
 }
 
+export function normalizeAndHashPhone(raw: string, defaultCountry = 'FR'): string | null {
+  const normalized = normalizePhone(raw, defaultCountry);
+  if (!normalized) return null;
+  return hashPhone(normalized);
+}
+
 /**
  * Normalise un email pour détecter les doublons Gmail.
  * - lowercase

@@ -11,7 +11,7 @@ export function getPool(): Pool {
       port:     parseInt(process.env.PGPORT ?? '5432'),
       database: process.env.PGDATABASE ?? 'openfranchise',
       user:     process.env.PGUSER     ?? 'postgres',
-      password: process.env.PGPASSWORD ?? 'postgres',
+      password: process.env.PGPASSWORD ?? 'larissa',
       max:      parseInt(process.env.PG_POOL_MAX ?? '20'),
       idleTimeoutMillis: 30_000,
       connectionTimeoutMillis: 5_000,
