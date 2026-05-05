@@ -15,28 +15,27 @@
     "lint": "eslint src tests --ext .ts"
   },
   "dependencies": {
-    "fastify": "^4.26.0",
-    "@fastify/rate-limit": "^9.1.0",
     "@fastify/cors": "^9.0.1",
-    "pg": "^8.11.3",
-    "zod": "^3.22.4",
-    "crypto": "^1.0.1",
-    "libphonenumber-js": "^1.10.60"
+    "@fastify/rate-limit": "^9.1.0",
+    "fastify": "^4.29.1",
+    "libphonenumber-js": "^1.10.60",
+    "pg": "^8.20.0",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@types/node": "^20.11.0",
-    "@types/pg": "^8.11.0",
     "@types/jest": "^29.5.11",
-    "typescript": "^5.3.3",
+    "@types/node": "^20.19.39",
+    "@types/pg": "^8.11.0",
+    "@types/supertest": "^6.0.2",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4",
+    "testcontainers": "^10.6.0",
+    "ts-jest": "^29.1.2",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
-    "jest": "^29.7.0",
-    "ts-jest": "^29.1.2",
-    "testcontainers": "^10.6.0",
-    "@types/supertest": "^6.0.2",
-    "supertest": "^6.3.4",
-    "eslint": "^8.56.0",
-    "@typescript-eslint/eslint-plugin": "^7.0.0",
-    "@typescript-eslint/parser": "^7.0.0"
+    "typescript": "^5.9.3"
   }
 }
